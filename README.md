@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 
 > Linux user · Self-hosting enthusiast · Aprendiendo un poco de todo
 
-Estoy en búsqueda de mi primera oportunidad profesional en desarrollo. No tengo años de experiencia, pero tengo algo que considero igual de importante: **curiosidad insaciable y la capacidad de aprender haciendo**.
+Estoy en busca de maximisar mi conocimiento antes de saltar a la siguente tecnologia para comprenderla. No tengo años de experiencia, pero tengo algo que considero igual de importante: **curiosidad insaciable y la capacidad de aprender haciendo**.
 
 Mientras busco, mantengo mi propio servidor, experimento con IA local, y documento todo lo que aprendo.
 
