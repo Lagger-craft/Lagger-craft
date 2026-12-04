@@ -23,16 +23,22 @@ servicios que ya existen:
 
 - **[Immich](https://immich.app/)** — Alternativa self-hosted a Google Photos, con scripts propios de respaldo a un disco aparte y verificación del backup antes de confiar en él
 - **ImmichGallery** — Servidor web en Flask para explorar y administrar ese Immich (álbumes, orden, filtros, subida con cola en background, borrado), con login propio, scrypt, CSRF, rate limiting y revalidación SSRF en cada request. Reemplazó al reproductor de música web que mantenía antes
-- **IA en la terminal** — Trabajo con modelos de IA **exclusivamente desde la terminal**, con el agente **Pi** y su configuración **gentleman programming** — un set de reglas de trabajo que le agregué: planificar por tareas, delegar en subagentes y revisar antes de cerrar (antes usaba OpenCode). Varios modelos según la tarea: `Qwen3.8-flash`, `glm-5.3-flash`, `mimo-v2.6-flash`, además de modelos locales vía [Ollama](https://ollama.com/). Dejé de lado las interfaces web para IA (OpenWebUI) y el plan de Xiaomi con `mimo-v2.6-pro`: el terminal es donde puedo automatizar, versionar y medir
+- **IA en la terminal** — Trabajo con modelos de IA **exclusivamente desde la terminal**: uso **Gentle-Shell** sobre el agente **Pi**, con la API key del plan pago **OpenCode Go** como proveedor. Su configuración **gentleman programming** es un set de reglas de trabajo que le agregué: planificar por tareas, delegar en subagentes y revisar antes de cerrar (antes usaba OpenCode como agente). Reparto así:
+  - `Qwen3.8-flash` → **orquestador**, la sesión principal que planifica y cierra
+  - `glm-5.3-flash` → trabajo delegado acotado (exploración, edición puntual, verificación)
+  - `mimo-v2.6-flash` → apoyo cuando conviene por costo o respuesta, y los lentes de revisión automática
+  - modelos locales vía [Ollama](https://ollama.com/) cuando no tienen que salir de la máquina
+
+  Dejé de lado las interfaces web para IA (OpenWebUI) y el plan de Xiaomi con `mimo-v2.6-pro`: el terminal es donde puedo automatizar, versionar y medir
 - **Syncthing** — Sincronización de archivos entre los dispositivos de la casa y el servidor, con la GUI escuchando solo en el propio host
 - **Pipelines personalizados** — Scripts en Python que extienden el flujo de trabajo con IA (filtros, funciones, integraciones)
 - **[Tailscale](https://tailscale.com/)** — VPN para acceso seguro remoto a todos los servicios
 - **WireGuard propio (wg-easy)** — Estoy migrando el acceso remoto a un servidor WireGuard con panel propio + DDNS, para que los dispositivos lleguen a los servicios **sin importar la red ni la dirección IP** desde la que estén
 
-Los stacks tienen que volver solos después de un reinicio y sobre cualquier montaje: binds con
+Los stacks tienen que volver solos después de un reinicio y sobre cualquier montaje. Para **self-hosting prefiero systemd** (units y timers declarativos para levantar, respaldar y reenganchar después del reboot): binds con
 `create_host_path: false` para que compose falle claro en vez de crear carpetas vacías, reintentos
-mientras la interfaz de red no tiene dirección, y en Void Linux servicios bajo **runit** con puertas
-de montaje y de red que fallan cerrado antes de tocar la base de datos.
+mientras la interfaz de red no tiene dirección; y cuando el host es Void Linux, la adaptación a
+**runit** con puertas de montaje y de red que fallan cerrado antes de tocar la base de datos.
 
 ### 🐧 Linux
 
@@ -47,10 +53,14 @@ Ese recorrido tiene motivos, no es coleccionismo:
 | Ubuntu · Fedora | **Telemetría**. Preferí algo que no me traiga servicios de reporte |
 | Linux Mint | Me resultó **aburrido**: no había nada que aprender tocándolo |
 | Nobara · Bazzite (inmutables) | Su **arquitectura no es personalizable**; el fixeo del sistema choca con la forma en que armo mi entorno |
-| Void Linux | Me **encantó**: bajo consumo y un manejo de servicios (runit/dinit) que no paga el costo de systemd |
-| CachyOS | **Volví** a ella: Fortnite pide systemd, y para jugar y probar necesito estar ahí |
+| Void Linux | Lo **probé y me encantó**: consumo bajo y un manejo de servicios (runit/dinit) muchísimo más liviano que systemd. Los stacks de servidor los adapté a runit, pero para self-hosting sigo prefiriendo systemd |
+| CachyOS | Volví porque el trabajo que hago pide **systemd completo**: los stacks se sostienen con units y timers, y hay software cuyo soporte está atado a systemd (entre él, juegos con anticheat). CachyOS me da eso sin salir del ecosistema Arch |
 
 Me quedo con **Arch y sus derivadas**: se construyen a mano y eso te obliga a entender lo que hay abajo.
+
+**Wayland preferentemente.** En el día a día uso **Hyprland** y **KDE Plasma 6**; ahora estoy probando
+**Niri** y **Umbriel**. La asistente que mantengo ([Ana](https://github.com/Lagger-craft/Ana)) está
+probada a diario sobre kwin_wayland y también corre en Hyprland y Niri.
 
 ### 🛡️ Ciberseguridad
 
