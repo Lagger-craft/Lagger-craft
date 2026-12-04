@@ -16,11 +16,14 @@ Mientras tanto, mantengo mi propio servidor, experimento con IA local y document
 
 ### Self-hosting & Servidores
 
-Mantengo un servidor propio con tres stacks que escribo y sostengo yo (todo orquestado con Docker Compose):
+Mantengo un servidor propio. Los **tres stacks que escribo y sostengo yo** son ImmichGallery (la
+capa web sobre Immich), los scripts de respaldo e inventario de Immich, y el acceso remoto
+(WireGuard propio, hoy conviviendo con Tailscale). Todo corre orquestado con Docker Compose sobre
+servicios que ya existen:
 
 - **[Immich](https://immich.app/)** — Alternativa self-hosted a Google Photos, con scripts propios de respaldo a un disco aparte y verificación del backup antes de confiar en él
 - **ImmichGallery** — Servidor web en Flask para explorar y administrar ese Immich (álbumes, orden, filtros, subida con cola en background, borrado), con login propio, scrypt, CSRF, rate limiting y revalidación SSRF en cada request. Reemplazó al reproductor de música web que mantenía antes
-- **IA en la terminal** — Trabajo con modelos de IA **exclusivamente desde la terminal**, con el agente **Pi** y la configuración **gentleman programming** (antes usaba OpenCode). Varios modelos según la tarea: `Qwen3.8-flash`, `glm-5.3-flash`, `mimo-v2.6-flash`, además de modelos locales vía [Ollama](https://ollama.com/). Dejé de lado las interfaces web para IA (OpenWebUI) y el plan de Xiaomi con `mimo-v2.6-pro`: el terminal es donde puedo automatizar, versionar y medir
+- **IA en la terminal** — Trabajo con modelos de IA **exclusivamente desde la terminal**, con el agente **Pi** y su configuración **gentleman programming** — un set de reglas de trabajo que le agregué: planificar por tareas, delegar en subagentes y revisar antes de cerrar (antes usaba OpenCode). Varios modelos según la tarea: `Qwen3.8-flash`, `glm-5.3-flash`, `mimo-v2.6-flash`, además de modelos locales vía [Ollama](https://ollama.com/). Dejé de lado las interfaces web para IA (OpenWebUI) y el plan de Xiaomi con `mimo-v2.6-pro`: el terminal es donde puedo automatizar, versionar y medir
 - **Syncthing** — Sincronización de archivos entre los dispositivos de la casa y el servidor, con la GUI escuchando solo en el propio host
 - **Pipelines personalizados** — Scripts en Python que extienden el flujo de trabajo con IA (filtros, funciones, integraciones)
 - **[Tailscale](https://tailscale.com/)** — VPN para acceso seguro remoto a todos los servicios
@@ -57,7 +60,7 @@ una app de escritorio o un servidor bien montado.
 - **Ciberseguridad y Privacidad 101 / 202 / 303** — Hixec
 - **Detección y Protección contra Malware** — Hixec
 - **Redes para Hacking Ético** — Hixec
-- **Título de Ingeniero en Informática** — Instituto Profesional DuocUC (nota de titulación 5,6)
+- **Título de Ingeniero en Informática** — Instituto Profesional DuocUC (nota de titulación 5,6, en la escala chilena de 1 a 7)
 
 Las constancias están publicadas (con los datos personales redactados) en el
 [portafolio](https://lagger-craft.github.io/portfolio/#ciberseguridad).
