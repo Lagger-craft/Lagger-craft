@@ -1,24 +1,14 @@
 # 👋 ¡Hola! Soy Francisco
-<!--
-**Lagger-craft/Lagger-craft** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+> Ingeniero en Informática (DuocUC) · Linux 4 años · Self-hosting · IA aplicada desde la terminal
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Busco **maximizar mi conocimiento antes de saltar a la siguiente tecnología** para comprenderla de verdad.
+No tengo una larga hoja de servicios, pero tengo algo que considero igual de importante:
+**curiosidad insaciable y la capacidad de aprender haciendo**.
 
-> Linux user · Self-hosting enthusiast · Aprendiendo un poco de todo
+Mientras tanto, mantengo mi propio servidor, experimento con IA local y documento todo lo que aprendo.
 
-Estoy en busca de maximisar mi conocimiento antes de saltar a la siguente tecnologia para comprenderla. No tengo años de experiencia, pero tengo algo que considero igual de importante: **curiosidad insaciable y la capacidad de aprender haciendo**.
-
-Mientras busco, mantengo mi propio servidor, experimento con IA local, y documento todo lo que aprendo.
+📄 **Curriculum / portafolio en formato web:** <https://lagger-craft.github.io/portfolio/>
 
 ---
 
@@ -26,21 +16,66 @@ Mientras busco, mantengo mi propio servidor, experimento con IA local, y documen
 
 ### Self-hosting & Servidores
 
-Mantengo un servidor propio con servicios autoalojados:
+Mantengo un servidor propio con tres stacks que escribo y sostengo yo (todo orquestado con Docker Compose):
 
-- **[Immich](https://immich.app/)** — Alternativa self-hosted a Google Photos para gestión de fotos
-- **[OpenWebUI](https://openwebui.com/) + [Ollama](https://ollama.com/)** — Interfaz web para modelos de IA corriendo localmente, sin depender de APIs externas
-- **Pipelines personalizados** — Scripts en Python que extienden las capacidades de OpenWebUI (filtros, funciones, integraciones)
+- **[Immich](https://immich.app/)** — Alternativa self-hosted a Google Photos, con scripts propios de respaldo a un disco aparte y verificación del backup antes de confiar en él
+- **ImmichGallery** — Servidor web en Flask para explorar y administrar ese Immich (álbumes, orden, filtros, subida con cola en background, borrado), con login propio, scrypt, CSRF, rate limiting y revalidación SSRF en cada request. Reemplazó al reproductor de música web que mantenía antes
+- **IA en la terminal** — Trabajo con modelos de IA **exclusivamente desde la terminal**, con el agente **Pi** y la configuración **gentleman programming** (antes usaba OpenCode). Varios modelos según la tarea: `Qwen3.8-flash`, `glm-5.3-flash`, `mimo-v2.6-flash`, además de modelos locales vía [Ollama](https://ollama.com/). Dejé de lado las interfaces web para IA (OpenWebUI) y el plan de Xiaomi con `mimo-v2.6-pro`: el terminal es donde puedo automatizar, versionar y medir
+- **Syncthing** — Sincronización de archivos entre los dispositivos de la casa y el servidor, con la GUI escuchando solo en el propio host
+- **Pipelines personalizados** — Scripts en Python que extienden el flujo de trabajo con IA (filtros, funciones, integraciones)
 - **[Tailscale](https://tailscale.com/)** — VPN para acceso seguro remoto a todos los servicios
+- **WireGuard propio (wg-easy)** — Estoy migrando el acceso remoto a un servidor WireGuard con panel propio + DDNS, para que los dispositivos lleguen a los servicios **sin importar la red ni la dirección IP** desde la que estén
 
-### Lo que aprendo y documento
+Los stacks tienen que volver solos después de un reinicio y sobre cualquier montaje: binds con
+`create_host_path: false` para que compose falle claro en vez de crear carpetas vacías, reintentos
+mientras la interfaz de red no tiene dirección, y en Void Linux servicios bajo **runit** con puertas
+de montaje y de red que fallan cerrado antes de tocar la base de datos.
 
-Tengo un vault de notas donde registro todo lo que voy aprendiendo. No son apuntes genéricos — son guías prácticas que escribo para mi yo del futuro (y para quien quiera leerlas):
+### 🐧 Linux
 
-- 🐧 **Linux** — Arch Linux, comandos esenciales, gestión de servicios con systemd
-- 🐳 **Docker** — Instalación, composición de servicios, troubleshooting
-- ⚡ **JavaScript** — Engines (V8, SpiderMonkey), JIT/AOT, tipado dinámico, performance
-- 📚 **Y más** — Cada tema nuevo se convierte en nota documentada
+**4 años de uso a nivel usuario**, pasando por las distros que más tiempo me duraron:
+**Arch Linux, CachyOS, Nobara, Fedora, Linux Mint, Ubuntu**. También probé **Void Linux** y los
+sabores inmutables como **Bazzite**.
+
+Ese recorrido tiene motivos, no es coleccionismo:
+
+| Distro | Por qué la dejé (o por qué volví) |
+| --- | --- |
+| Ubuntu · Fedora | **Telemetría**. Preferí algo que no me traiga servicios de reporte |
+| Linux Mint | Me resultó **aburrido**: no había nada que aprender tocándolo |
+| Nobara · Bazzite (inmutables) | Su **arquitectura no es personalizable**; el fixeo del sistema choca con la forma en que armo mi entorno |
+| Void Linux | Me **encantó**: bajo consumo y un manejo de servicios (runit/dinit) que no paga el costo de systemd |
+| CachyOS | **Volví** a ella: Fortnite pide systemd, y para jugar y probar necesito estar ahí |
+
+Me quedo con **Arch y sus derivadas**: se construyen a mano y eso te obliga a entender lo que hay abajo.
+
+### 🛡️ Ciberseguridad
+
+No trabajo solo con IA: tengo una base formada en seguridad, que es la parte que sostiene una web,
+una app de escritorio o un servidor bien montado.
+
+- **Ciberseguridad y Privacidad 101 / 202 / 303** — Hixec
+- **Detección y Protección contra Malware** — Hixec
+- **Redes para Hacking Ético** — Hixec
+- **Título de Ingeniero en Informática** — Instituto Profesional DuocUC (nota de titulación 5,6)
+
+Las constancias están publicadas (con los datos personales redactados) en el
+[portafolio](https://lagger-craft.github.io/portfolio/#ciberseguridad).
+
+---
+
+## 🧰 Proyectos
+
+| Proyecto | Estado |
+| --- | --- |
+| **[Ana](https://github.com/Lagger-craft/Ana)** — asistente virtual con voz, visión y overlay para Linux/Wayland | 🟢 Activo |
+| **[OfertasTelefonos](https://github.com/Lagger-craft/OfertasTelefonos)** — tracker local de precios de reacondicionados, solo stdlib | 🟢 Activo |
+| **[mi_boleta](https://github.com/Lagger-craft/mi_boleta)** — Flutter: OCR de boletas chilenas, 100% local | 🟡 Beta cerrada previa a Play Store, funcional en celular |
+| **ImmichGallery** — galería web sobre Immich (Flask) | 🔵 Corriendo en mi servidor, repo todavía privado |
+| **[mango-desktop](https://github.com/Lagger-craft/mango-desktop)** — setup MangoWM + Quickshell | ⚪ Sin mantenimiento (migré a Hyprland), queda como referencia |
+
+Algunos proyectos todavía no están públicos: se están desarrollando en repos privados y se suman
+cuando tienen código que valga la pena mostrar.
 
 ---
 
@@ -48,9 +83,11 @@ Tengo un vault de notas donde registro todo lo que voy aprendiendo. No son apunt
 
 No me conformo con que "funcione". Necesito entender **por qué** funciona.
 
-Si instalo Docker, quiero saber cómo levanta un contenedor. Si uso React, quiero entender qué pasa con el Virtual DOM. Si corro un modelo de IA local, quiero saber cómo se conecta todo.
+Si instalo Docker, quiero saber cómo levanta un contenedor. Si uso React, quiero entender qué pasa
+con el Virtual DOM. Si corro un modelo de IA local, quiero saber cómo se conecta todo.
 
 Esa obsesión por entender las capas inferiores es lo que me diferencia.
 
 ---
+
 > *"Arch no se instala, se construye. Y una vez que lo construís, entendés cómo funciona una computadora de verdad."*
