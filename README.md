@@ -16,10 +16,8 @@ Mientras tanto, mantengo mi propio servidor, experimento con IA local y document
 
 ### Self-hosting & Servidores
 
-Mantengo un servidor propio. Los **tres stacks que escribo y sostengo yo** son ImmichGallery (la
-capa web sobre Immich), los scripts de respaldo e inventario de Immich, y el acceso remoto
-(WireGuard propio, hoy conviviendo con Tailscale). Todo corre orquestado con Docker Compose sobre
-servicios que ya existen:
+Mantengo un servidor propio. Sostengo **tres stacks** —Immich, ImmichGallery y Syncthing— más el
+**acceso remoto** con un servidor WireGuard propio, todo orquestado con Docker Compose:
 
 - **[Immich](https://immich.app/)** — Alternativa self-hosted a Google Photos, con scripts propios de respaldo a un disco aparte y verificación del backup antes de confiar en él
 - **ImmichGallery** — Servidor web en Flask para explorar y administrar ese Immich (álbumes, orden, filtros, subida con cola en background, borrado), con login propio, scrypt, CSRF, rate limiting y revalidación SSRF en cada request. Reemplazó al reproductor de música web que mantenía antes
@@ -74,6 +72,17 @@ una app de escritorio o un servidor bien montado.
 
 Las constancias están publicadas (con los datos personales redactados) en el
 [portafolio](https://lagger-craft.github.io/portfolio/#ciberseguridad).
+
+### 📚 Lo que aprendo y documento
+
+Tengo un vault de notas donde registro todo lo que voy aprendiendo. No son apuntes genéricos — son
+guías prácticas que escribo para mi yo del futuro (y para quien quiera leerlas):
+
+- 🐧 **Linux** — Arch Linux y derivadas, comandos esenciales, gestión de servicios con systemd y también con runit
+- 🐳 **Docker** — instalación, composición de servicios, redes entre stacks, troubleshooting
+- 🖥️ **Wayland** — compositores e interacción con el escritorio desde la terminal
+- ⚡ **JavaScript** — engines (V8, SpiderMonkey), JIT/AOT, tipado dinámico, performance
+- 📚 **Y más** — cada tema nuevo se convierte en nota documentada
 
 ---
 
