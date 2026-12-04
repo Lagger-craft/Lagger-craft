@@ -52,7 +52,7 @@ Cada cambio tuvo un criterio, no es coleccionismo:
 | Linux Mint | **No marcaba una diferencia real frente a Windows en el uso diario**: el escritorio venía resuelto y no permitía intervenir las capas que quería entender |
 | Nobara · Bazzite (inmutables) | Su **arquitectura no es personalizable**; el sistema fixeado choca con la forma en que armo mi entorno |
 | Void Linux | Me **convenció su modelo de servicios**: consumo bajo y runit/dinit mucho más livianos que systemd. Los stacks de servidor los adapté a runit, pero para self-hosting sigo prefiriendo systemd |
-| CachyOS | Volví porque el trabajo que hago pide **systemd completo**: los stacks se sostienen con units y timers, y hay software cuyo soporte está atado a systemd (entre él, juegos con anticheat). CachyOS me da eso sin salir del ecosistema Arch |
+| CachyOS | Volví porque el trabajo que hago pide **systemd completo**: los stacks se sostienen con units y timers, y hay software cuyo soporte está atado a systemd (entre él, entretenimiento interactivo que exige validación a nivel de kernel). CachyOS me da eso sin salir del ecosistema Arch |
 
 Me quedo con **Arch y sus derivadas**: se construyen a mano y obligan a entender lo que hay debajo del escritorio.
 
