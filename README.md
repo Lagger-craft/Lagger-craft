@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy Francisco
 
-> Ingeniero en Informática (DuocUC) · Linux 4 años · Self-hosting · IA aplicada desde la terminal
+> Ingeniero en Informática (DuocUC) · Linux cuatro años · Self-hosting · IA aplicada desde la terminal
 
 Busco **maximizar mi conocimiento antes de saltar a la siguiente tecnología** para comprenderla de verdad.
 No tengo una larga hoja de servicios, pero tengo algo que considero igual de importante:
@@ -40,24 +40,23 @@ mientras la interfaz de red no tiene dirección; y cuando el host es Void Linux,
 
 ### 🐧 Linux
 
-**4 años de uso a nivel usuario**, pasando por las distros que más tiempo me duraron:
-**Arch Linux, CachyOS, Nobara, Fedora, Linux Mint, Ubuntu**. También probé **Void Linux** y los
+**Cuatro años de uso diario como sistema principal**, pasando por las distros que más tiempo me
+duraron: **Arch Linux, CachyOS, Nobara, Fedora, Linux Mint, Ubuntu**. También probé **Void Linux** y
 sabores inmutables como **Bazzite**.
 
-Ese recorrido tiene motivos, no es coleccionismo:
+Cada cambio tuvo un criterio, no es coleccionismo:
 
-| Distro | Por qué la dejé (o por qué volví) |
+| Distro | Qué me llevó a cambiar |
 | --- | --- |
-| Ubuntu · Fedora | **Telemetría**. Preferí algo que no me traiga servicios de reporte |
-| Linux Mint | Me resultó **aburrido**: no había nada que aprender tocándolo |
-| Nobara · Bazzite (inmutables) | Su **arquitectura no es personalizable**; el fixeo del sistema choca con la forma en que armo mi entorno |
-| Void Linux | Lo **probé y me encantó**: consumo bajo y un manejo de servicios (runit/dinit) muchísimo más liviano que systemd. Los stacks de servidor los adapté a runit, pero para self-hosting sigo prefiriendo systemd |
+| Ubuntu · Fedora | La **telemetría**: necesitaba un sistema sin servicios de reporte saliendo de la máquina |
+| Linux Mint | **No marcaba una diferencia real frente a Windows en el uso diario**: el escritorio venía resuelto y no permitía intervenir las capas que quería entender |
+| Nobara · Bazzite (inmutables) | Su **arquitectura no es personalizable**; el sistema fixeado choca con la forma en que armo mi entorno |
+| Void Linux | Me **convenció su modelo de servicios**: consumo bajo y runit/dinit mucho más livianos que systemd. Los stacks de servidor los adapté a runit, pero para self-hosting sigo prefiriendo systemd |
 | CachyOS | Volví porque el trabajo que hago pide **systemd completo**: los stacks se sostienen con units y timers, y hay software cuyo soporte está atado a systemd (entre él, juegos con anticheat). CachyOS me da eso sin salir del ecosistema Arch |
 
-Me quedo con **Arch y sus derivadas**: se construyen a mano y eso te obliga a entender lo que hay abajo.
+Me quedo con **Arch y sus derivadas**: se construyen a mano y obligan a entender lo que hay debajo del escritorio.
 
-**Wayland preferentemente.** En el día a día uso **Hyprland** y **KDE Plasma 6**; ahora estoy probando
-**Niri** y **Umbriel**. La asistente que mantengo ([Ana](https://github.com/Lagger-craft/Ana)) está
+**Uso Wayland como base.** En el día a día uso **Hyprland** y **KDE Plasma 6**; **Niri** y **Umbriel** están en evaluación. La asistente que mantengo ([Ana](https://github.com/Lagger-craft/Ana)) está
 probada a diario sobre kwin_wayland y también corre en Hyprland y Niri.
 
 ### 🛡️ Ciberseguridad
@@ -70,8 +69,9 @@ una app de escritorio o un servidor bien montado.
 - **Redes para Hacking Ético** — Hixec
 - **Título de Ingeniero en Informática** — Instituto Profesional DuocUC (nota de titulación 5,6, en la escala chilena de 1 a 7)
 
-Las constancias están publicadas (con los datos personales redactados) en el
-[portafolio](https://lagger-craft.github.io/portfolio/#ciberseguridad).
+Las constancias están publicadas en el [portafolio](https://lagger-craft.github.io/portfolio/#ciberseguridad)
+como imágenes de referencia, con los datos personales y los códigos de validación cubiertos; los
+archivos originales se adjuntan junto con el CV cuando se necesita verificarlos.
 
 ### 📚 Lo que aprendo y documento
 
@@ -92,7 +92,7 @@ guías prácticas que escribo para mi yo del futuro (y para quien quiera leerlas
 | --- | --- |
 | **[Ana](https://github.com/Lagger-craft/Ana)** — asistente virtual con voz, visión y overlay para Linux/Wayland | 🟢 Activo |
 | **[OfertasTelefonos](https://github.com/Lagger-craft/OfertasTelefonos)** — tracker local de precios de reacondicionados, solo stdlib | 🟢 Activo |
-| **[mi_boleta](https://github.com/Lagger-craft/mi_boleta)** — Flutter: OCR de boletas chilenas, 100% local | 🟡 Beta cerrada previa a Play Store, funcional en celular |
+| **mi_boleta** — Flutter: OCR de boletas chilenas, 100% local | 🟡 Beta cerrada previa a Play Store, funcional en celular · repositorio privado, demo y código a solicitud |
 | **ImmichGallery** — galería web sobre Immich (Flask) | 🔵 Corriendo en mi servidor, repo todavía privado |
 | **[mango-desktop](https://github.com/Lagger-craft/mango-desktop)** — setup MangoWM + Quickshell | ⚪ Sin mantenimiento (migré a Hyprland), queda como referencia |
 
